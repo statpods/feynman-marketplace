@@ -1,0 +1,12 @@
+{
+  "name": "feynman",
+  "version": "1.0.0",
+  "description": "Feynman research skills: deep-research, eli5, literature-review, peer-review, paper-writing, autoresearch, source-comparison, and more.",
+  "author": {
+    "name": "Companion AI",
+    "url": "https://github.com/getcompanion-ai/feynman"
+  },
+  "homepage": "https://feynman.is",
+  "repository": "https://github.com/getcompanion-ai/feynman",
+  "license": "MIT"
+}
